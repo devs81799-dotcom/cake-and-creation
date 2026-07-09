@@ -1,0 +1,6 @@
+{
+  "name": "Cakes n Creations",
+  "description": "Premium, fresh, custom-crafted eggless cakes and desserts by Rajshree Bakal in Bari, Dholpur, Rajasthan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

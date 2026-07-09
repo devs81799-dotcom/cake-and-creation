@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "Plus Jakarta Sans", system-ui, sans-serif;
+  
+  --color-cream: #fdf6f0;
+  --color-blush: #fce4ec;
+  --color-berry: #880e4f;
+  --color-chocolate: #3d2b1f;
+  --color-gold: #d4af37;
+  --color-gold-light: #e9d5a1;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-chocolate);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-cream);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-berry);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #731e42;
+}
+
+/* Soft Drip Shadow & glow utilities */
+.text-shadow-gold {
+  text-shadow: 0 2px 4px rgba(212, 175, 55, 0.2);
+}
+
+.text-shadow-berry {
+  text-shadow: 0 2px 10px rgba(143, 45, 86, 0.15);
+}
+
